@@ -1,0 +1,10 @@
+# Kompilierte Binaries (gcc -o <name> ohne Endung) ignorieren:
+# alles ignorieren, dann Ordner und Dateien mit Endung wieder erlauben
+*
+!*/
+!*.*
+!README
+
+# PlatformIO / Editor
+.pio/
+.vscode/
